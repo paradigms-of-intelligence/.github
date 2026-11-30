@@ -20,6 +20,7 @@ To learn more about these paradigms shifts, see [AI Is Evolving - And Changing O
 ## Research Publications
 | Title | Publication |  Author(s) | Publication Date|
 | ---- | ---------- | -------| ----- |
+|[Defining and Generating Compositional Structure](https://www.mdpi.com/1099-4300/28/12/1315) | Entropy| Eric Elmoznino, Tejas Kasetty, **Blaise Agüera y Arcas**, Yoshua Bengio, **Guillaume Lajoie**| Novemeber 27, 2026|
 |[A latent control model for realistic rodent motion](https://arxiv.org/abs/2610.27279) | NeurIPS 2026 | **Aidan Sirbu**, Charles Y. Zhang, Yuanjia Yang, Bence P. Ölveczky, Talmo D. Pereira, **Blake A. Richards**| October 19, 2026|
 |[Diffusion as a Training Curriculum for Timestep-Free Iterative Reasoning](https://arxiv.org/abs/2609.01449) | NeurIPS 2026 Workshop | **Mariia Drozdova**, **Aidan Sirbu**, **Pietro Miotti**, **Robert Obryk**, **Mayalen Etcheverry**, **Eyvind Niklasson**, **Blake Richards**| October 14, 2026|
 |[Towards a future space-based, highly scalable AI infrastructure system design](https://www.cell.com/joule/fulltext/S2542-4351(26)00362-4)| Joule | **Blaise Aguera y Arcas**, **Travis Beals**, **Maria Biggs,** **Jessica Bloom**, **Thomas Fischbacher**, **Konstantin Gromov**, **Urs Koester**, **Rishiraj Pravahan**, James Manyika | October 1, 2026|
